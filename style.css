@@ -1,0 +1,391 @@
+body {
+    background: #10172a;
+    color:white;
+     font-family: Arial;
+     text-align: center;
+     margin:0;
+}
+header {
+    background: #202c46;
+    padding: 20px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-direction: row;
+}
+
+nav a{
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+section {
+
+    padding: 40px;
+}
+
+button{
+    background:#7868ed ;
+    color: white;
+    padding: 12px 20px;
+    border:none;
+     border-radius:6px ;
+     cursor: pointer;
+}
+footer{
+    background: #202c46;
+    padding:15px
+}
+.feature-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.feature-card {
+    background: #202c46;
+    width: 220px;
+    padding: 20px;
+    border: 1px solid #e609ea;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.feature-card:hover {
+    background: #e70bd9;
+    transform: translateY(-4px);
+    padding:20px;
+}
+
+#tips {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#tips .feature-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#tips .feature-card {
+    width: 250px;
+    max-width: 100%;
+    margin: 0;
+    padding: 25px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+#recovery{
+    padding:40px;
+    text-align:center;
+
+}
+#recovery input,
+#recovery select{
+    display: block;
+    width:250px;
+    padding:12px;
+    margin:15px auto;
+    border-radius:6px;
+    border:none;
+}
+#recovery button{
+    margin-top:10px;
+}
+#password{
+    padding:40px;
+    border-radius:6px;
+    border:none;
+    margin: 15px;
+
+}
+details {
+    margin-top: 12px;
+    text-align: left;
+    cursor: pointer;
+}
+
+summary {
+    color: #a99aff;
+    font-weight: bold;
+}
+
+
+.quiz-card {
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 25px;
+    text-align: center;
+    background: #25284f;
+    border: 1px solid #e2fb06;
+    border-radius: 15px;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+#options button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#nextBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#finalScore {
+    color: lightgreen;
+    margin-top: 20px;
+}
+#message {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.footer {
+    background: #111a2e;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+    border-top: 2px solid #7868ed;
+}
+
+.footer h2 {
+    color: #a99bff;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    color: #a99bff;
+}
+
+.disclaimer {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 13px;
+    color: #c5c5c5;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #999;
+}
+.feature-card {
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(120, 104, 237, 0.3);
+    border-color: #a99bff;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #10172a, #29205c);
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #b6a8ff;
+    margin: 15px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.7;
+    color: #dddddd;
+}
+
+.hero .tagline {
+    color: #a99bff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    background: #7868ed;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #554392;
+    transform: scale(1.05);
+}
+
+#checklist {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.checklist-card {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #202c46;
+    border: 1px solid #7868ed;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.checklist-card label {
+    display: block;
+    margin: 18px 0;
+    cursor: pointer;
+}
+
+#checklistResult {
+    color: #a99bff;
+    font-weight: bold;
+    text-align: center;
+}
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background: #111a2e;
+    border-radius: 10px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 14px;
+    background: #7868ed;
+    border-radius: 10px;
+    transition: width 0.4s;
+}
+
+#resetChecklist {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background: #7868ed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#resetChecklist:hover {
+    background: #5c4bd1;
+}
+
+#finalScore {
+    color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
+
+#finalScore {
+    white-space: pre-line;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .quiz-card,
+    .checklist-card {
+        width: 90%;
+        padding: 15px;
+    }
+
+    input,
+    select,
+    button {
+        max-width: 100%;
+    }
+
+}
+
+
+.footer {
+    background: #10172a;
+    padding: 30px 15px;
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #7868ed;
+}
+
+.footer h3 {
+    color: #a99bff;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #ccc;
+    margin: 8px;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insta Recover</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2> Insta Recover</h2>
+        <nav>
+            <a href="#home">Home</a><br>
+            <a href="#features">Features</a><br>
+            <a href="#about">About</a><br>
+            <a href="tips">Security Tips</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+    </header>                                                                               
+    <section id="home">
+        <h1>Secure Your Account</h1>
+        <p>Learn to protect your digital identity.</p>
+        <button onclick="showMessage()">Get Started</button>
+    </section>
+
+    <section id="features">
+        <h1>Our Features</h1>
+        <div class="feature-container">
+
+        <div class="feature-card">
+        <h2>Password Security</h2>
+        <p>Learn about strong passwords.</p>
+        </div>
+         <div class="feature-card">
+        <h3>Account Recovery</h3>
+        <p>Explore safe recovery methods.</p>
+        </div>
+         <div class="feature-card">
+        <h3>Security Awareness</h3>
+        <p>Learn to recognise onlinr threats.</p>
+        </div>
+        </div>
+    </section>
+    <section id="password">
+        <h2>Password Strength Checker</h2>
+        <input type="password" id="pass" placeholder="Enter a test password">
+        <button onClick="checkPassword()">CheckPassword</button>
+        <h3 id="result">Result will appear here</h3>
+    </section>
+<section id="tips">
+    <h2>Security Tips</h2>
+    <div class="feature-container">
+        <div class="feature-card">
+            <h3>Strong Passwords</h3>
+            <p>Use long and unique passwords for 
+                your accounts.
+            </p>
+            <details><summary>Read More</summary><p>Use a different password for every account. Avoid common words and personal information use
+                mix characters with numbers and special symbols.</p></details>
+        </div>
+        <div class="feature-card">
+            <h3>Enable 2FA</h3>
+            <p>Use two factor authentication for extra security.</p>
+            <details><summary>Read more</summary><p>Two factor authentication
+                adds another layer of account protection.
+            </p></details></div>
+        <div class="feature-card">
+            <h3>Avoid Fake Links</h3>
+            <p>Never click suspecious links or messages.</p>
+            <details>
+                <summary>Read more</summary>Check website addresses carefully.
+            Avoid suspecious links and messages.</details>
+        </div>
+    </div>
+</section>
+
+
+<section id="quiz">
+    <h2>Security Awareness Quiz</h2>
+
+    <div class="quiz-card">
+        <h3 id="questionNumber">Question 1 of 5</h3>
+
+        <p id="questionText"></p>
+
+        <div id="options"></div>
+
+        <p id="quizResult">Choose your answer.</p>
+
+        <button type="button" id="nextBtn" disabled>
+            Next Question
+        </button>
+
+        <h3 id="finalScore"></h3>
+        <button type="button" id="retryBtn" style="display:none;">
+    Try Again
+</button>
+    </div>
+</section>
+
+
+    
+<section id="about">
+    <h2>About InstaRecover</h2>
+
+    <div class="about-card">
+
+        <h3>Protect Your Digital Identity</h3>
+
+        <p>
+            InstaRecover is a beginner-friendly cybersecurity
+            awareness project designed to educate users about
+            online account security and digital safety.
+        </p>
+
+        <p>
+            It provides interactive tools such as a password
+            checker, security awareness quiz, account security
+            checklist and simulated account recovery.
+        </p>
+
+        <p>
+            The main goal is to help users understand
+            cybersecurity through simple and interactive learning.
+        </p>
+
+        <p class="demo-note">
+            Note: This is an educational demonstration.
+            It does not connect to or recover real accounts.
+        </p>
+
+    </div>
+</section>
+
+    <section id="recovery">
+        <h2>Account Recovery</h2>
+        <p>Recover your demo account safely.</p>
+        <form id="recoveryForm">
+            <input type="text" id="username" placeholder="Enter demo username"required>
+            <select id="method"required>
+                <option value="">Choose recovery method</option>
+                <option value="email">Email Verification</option>
+                <option value="security">Security questions</option>
+                
+            </select>
+            <button type="submit">Continue</button>
+        </form>
+        <p id="message"></p>
+    </section>
+     <footer>
+        <p>
+            © 2026 InstaRecover
+        </p>
+
+     </footer>                                                                                                        
+     <script src="script.js"></script>
+     
+<section id="checklist">
+    <h2>Account Security Checklist</h2>
+    <p>Check the security practices you follow.</p>
+
+    <div class="checklist-card">
+        <label>
+            <input type="checkbox">
+            I use a strong and unique password.
+        </label>
+
+        <label>
+            <input type="checkbox">
+            I enable two-factor authentication.
+        </label>
+
+        <label>
+            <input type="checkbox">
+            I never share my OTP.
+        </label>
+
+        <label>
+            <input type="checkbox">
+            I check links before opening them.
+        </label>
+
+        <p id="checklistResult">0 of 4 completed (0%)</p>
+
+<div class="progress-track">
+    <div id="progressBar"></div>
+</div>
+<button type="button" id="resetChecklist">
+    Reset Progress
+</button>
+</section>
+     
+<footer class="footer">
+    <h3>InstaRecover</h3>
+
+    <p>Cybersecurity Awareness Project</p>
+
+    <p>
+        Learn. Protect. Stay Secure.
+    </p>
+
+    <p class="copyright">
+        &copy; 2026 InstaRecover. Educational Demo Only.
+    </p>
+</footer>
+
+</body>
+</html>
